@@ -7,10 +7,9 @@ Before start be sure to have dependencies installed and configured on your syste
 * apache2 
 * mysql-server
 * php
-
-If you want to use RaspiControl also to running commands that requires root permissions (for example start and stop a service or shutdown the system) in a secure way you have also to install:
 * python
-* inotify-tools
+* notify-tools  
+Last two packages are optional, but if you want to use RaspiControl also to running commands that requires root permissions (for example start and stop a service or shutdown the system) in a secure way you have also to install them.
 
 To be sure that a package is installed on your system you can run command  
 `# dpkg -l | grep name`  
@@ -20,11 +19,31 @@ where name is the name of the package, or a part of it.
 If you want you can add an user that will be the owner of the application, to do that run command  
 `# useradd -d /var/www/control -m raspicontrol`  
 than you can extract .zip file in /var/www/control and apply permissions with command  
-`# chown raspicontrol -R /var/www/control`
+```
+# chown raspicontrol -R /var/www/control
+# chmod 400 -R /var/www/control/install
+# chmod 400 -R /var/www/control/tools
+```
 ### Database
 We have to prepare database that will contains application data like users, script, authorization, etc...  
 To do this we have to connect to mysql with root username  
 `# mysql -u root -p`  
-Now we can execute commands for create a user and a database
-`CREATE DATABASE raspicontrol;
- CREATE USER raspicontrol@localhost IDENTIFIED BY 'password';` 
+Now we can execute commands for create a user and a database.  
+```sql
+CREATE DATABASE raspicontrol;  
+CREATE USER raspicontrol@localhost IDENTIFIED BY 'password';
+```
+You can substitute raspicontrol with other names if you want, and you must choose a strongest password.   
+Now we can set permission for our database   
+```sql
+GRANT ALL PRIVILEGES ON raspicontrol.* TO raspicontrol@localhost;
+FLUSH PRIVILEGES;
+EXIT;
+```  
+After user and database creation we can import database dump in our new DB, to do that move in the app's directory (/var/www/control) and then execute command to import database dump
+```
+# mysql -u raspicontrol < install/raspicontrol.sql
+``
+
+## Installation
+...
