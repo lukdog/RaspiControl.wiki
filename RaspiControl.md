@@ -11,7 +11,7 @@ In order to use application you have to **install** and **configure it** in the 
 * Download .zip file from GitHub.
 * Install application in your web root directory.
 * Configure it from configuration file: Configuration.
-* Add scripts that can be executed from application.
+* Add scripts that can be executed from application.  
 **Now you are ready to use it from browser**.
 
 ## Tested Environments 
