@@ -1,4 +1,4 @@
-# Welcome to the RaspiControl wiki!
+# RaspiControl
 RaspiControl is a **web application** written in PHP, that permits to control your _RaspberryPi_ (or others Linux System) from browsers, in particular from **smartphones**.
 In order to use application for running also some command that requires root permissions, there is a **backend** written in Python that user can install (_optionally_) on machine. 
 
