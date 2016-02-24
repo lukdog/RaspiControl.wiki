@@ -43,7 +43,7 @@ EXIT;
 After user and database creation we can import database dump in our new DB, to do that move in the app's directory (/var/www/control) and then execute command to import database dump
 ```
 # mysql -u raspicontrol < install/raspicontrol.sql
-``
+```
 
 ## Installation
 ...
