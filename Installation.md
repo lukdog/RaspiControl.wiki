@@ -1,5 +1,5 @@
 # Installation
-In this page I'll explain you how to install application on your Raspberry Pi with Raspbian, with same procedure you can install it on others Linux machines.
+In this page I will explain you how to install application on your Raspberry Pi with Raspbian, with same procedure you can install it on others Linux machines.
 For Non-Debian distribution commands can be different.
 
 ### Dependencies
@@ -46,4 +46,13 @@ After user and database creation we can import database dump in our new DB, to d
 ```
 
 ## Installation
-...
+Now, you are ready to install RaspiControl backend and use it to control your Raspbian device. 
+Move in install directory inside RaspiControl (_/var/www/rapicontrol/install_), from here you can run install script:
+```
+# chmod 500 install.sh
+# ./install.sh
+```
+In this way you are going to install RaspiControl and the python daemon that permits you to run sudo command in a secure way.
+if you want is possible also to choose what script have to install, to do this take a look to **install.sh script page**.
+
+Now you are ready to configure it...
