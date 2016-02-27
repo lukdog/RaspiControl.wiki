@@ -60,7 +60,8 @@ When you have created some category we can move to SCRIPTS and configure command
 * CMD: command that have to be executed:
   * If a root command you have to insert the name (of service or action) that you have before semicolon in configuration file.
   * If a non root command you have to insert the real command that have to be executed (_Example: ping 8.8.8.8_).
-* TYPE: the type inserted in configuration file, or if a non root command: ***4***  
+* TYPE: the type inserted in configuration file, or if a non root command: ***4***
+* ALERT: an alert that will be showed to users when execute this command
 
 For Example: if i have to configure ***vsftpd*** scripts as in my example of services configuration i will insert three lines: 
  
