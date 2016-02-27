@@ -46,7 +46,7 @@ Actions are very similar to services but have only one type, before ':' you have
     "mount_nas": "mount /dev/sdb1 /media/nas"
   }
 ```
-there are other options that will be explained later in the optional configuration.
+there are other options that will be explained later in the [optional configuration](https://github.com/lukdog/RaspiControl/wiki/Optional-Configuration).
 
 ## Database Configuration (_Temporary_)
 I'm working to automatize this process but at the moment you have to do it manually, in fact actions and services are now configured for backend but ***not for the application***, that need scripts in database.  
