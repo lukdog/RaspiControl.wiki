@@ -7,11 +7,10 @@ RaspiControl have some **dependencies** that have to be installed on your machin
 
 
 ## Installation and Configuration
-In order to use application you have to **install** and **configure it** in the proper way. It can be done in four simple steps:
+In order to use application you have to **install** and **configure it** in the proper way. It can be done in three simple steps:
 * Download .zip file from GitHub.
-* [Install Application](https://github.com/lukdog/RaspiControl/wiki/Installation#installation) in your web root directory.
-* Configure it from configuration file: Configuration.
-* Add scripts that can be executed from application.  
+* [Install Application](https://github.com/lukdog/RaspiControl/wiki/Configuration) in your web root directory.
+* [Configure it](https://github.com/lukdog/RaspiControl/wiki/Configuration) from configuration file.     
 **Now you are ready to use it from browser**.
 
 ## Tested Environments 
