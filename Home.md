@@ -14,5 +14,5 @@ In order to use application you have to **install** and **configure it** in the 
 **Now you are ready to use it from browser**.
 
 ## Tested Environments 
-I tested application on Raspbian on Raspberry Pi Version B, with Apache2, MySQL, PHP, Python and inotify-tools installed. I also tested it on a Debian PC with same environment and it worked with good.
+I tested application on Raspbian on Raspberry Pi Version B, with Apache2, MySQL, PHP, Python and inotify-tools installed. I also tested it on a Debian PC with same environment and it worked good.
 I'm working to test it also in other distribution and platforms with different environments.
