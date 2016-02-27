@@ -23,12 +23,12 @@ where you have to insert:
 you can use a text editor to do this (_vi, nano_)  
 
 ### Command configurations
-there are two kind of command that can be configured in this file:
+There are two kind of command that can be configured in this file:
 * Services: command that can be executed to manage services (_start, stop, reload, etc..._)
 * Actions: actions that have to be executed with root permissions (_reboot, poweroff, mount, etc..._)  
 
 #### Services
-to configure a service you need to add a line where you have to write service name (without spaces) and at most three command that can be executed.
+To configure a service you need to add a line where you have to write service name (without spaces) and at most three command that can be executed.
 ```json
 "services": {
     "vsftpd": "start|stop|reload",
@@ -36,21 +36,20 @@ to configure a service you need to add a line where you have to write service na
     "servicename": "type1|type2|type3"
   }
 ```
-types define three different actions that application can execute, it's important to remember the action that we assign to each type because it will be useful in database configuration.
+types define ***three different command*** that application can execute, it's important to remember the action that we assign to each type because it will be useful in database configuration.
 
 #### Actions
-actions are very similar to services but have only one type, before ':' you have to type an univocal name without spaces, after ':' you have to type the real command that have to be executed on raspberry.
+Actions are very similar to services but have only one type, before ':' you have to type an ***univocal*** name without spaces, after ':' you have to type the real command that have to be executed on raspberry.
 ```json
 "actions": {
     "reboot": "reboot",
     "mount_nas": "mount /dev/sdb1 /media/nas"
   }
 ```
-
 there are other options that will be explained later in the optional configuration.
 
 ## Database Configuration (_Temporary_)
-I'm working to automatize this process but at the moment you have to do it manually, in fact actions and services are now configured for backend but not for the application, that need scripts in database.  
+I'm working to automatize this process but at the moment you have to do it manually, in fact actions and services are now configured for backend but ***not for the application***, that need scripts in database.  
 To configure them, we can use _phpmyadmin_ : `# apt-get install phpmyadmin`.  
 
 When you have installed it, you can connect to _http://raspberry_host/phpmyadmin/_ and login with raspicontrol account, then you can open CATEGORIES Table and insert some lines with category names: (_General, File Sharing, Etc..._).
@@ -63,5 +62,13 @@ When you have created some category we can move to SCRIPTS and configure command
   * If a non root command you have to insert the real command that have to be executed (_Example: ping 8.8.8.8_).
 * TYPE: the type inserted in configuration file, or if a non root command: ***4***  
 
-For Example if i have to configure vsftpd scripts as in my example of services configuration i will insert three lines:  
-|NAME 
+For Example: if i have to configure ***vsftpd*** scripts as in my example of services configuration i will insert three lines: 
+ 
+NAME | CATEGORY | CMD | TYPE
+--- | --- | --- | ---
+Start FTP | File Sharing | vsftpd| 1
+Stop FTP | File Sharing |vsftpd | 2
+Realod FTP | File Sharing | vsftpd| 3
+
+## User configuration
+When your application is configured you can use use it from your browser: _http://raspberry_host/control/_, when you connect it for the first time, app will ask you to create the first ***admin user***, than you can login and use it.
