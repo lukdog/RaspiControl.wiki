@@ -53,6 +53,6 @@ Move in install directory inside RaspiControl (_/var/www/rapicontrol/install_), 
 # ./install.sh
 ```
 In this way you are going to install RaspiControl and the python daemon that permits you to run sudo command in a secure way.
-if you want is possible also to choose what script have to install, to do this take a look to **install.sh script page**.
+if you want is possible also to choose what script have to install, to do this take a look to [install.sh script page](https://github.com/lukdog/RaspiControl/wiki/Install-Script).
 
 Now you are ready to configure it...
