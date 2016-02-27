@@ -69,7 +69,7 @@ NAME | CATEGORY | CMD | TYPE | ALERT
 --- | --- | --- | --- | ---
 Start FTP | File Sharing | vsftpd| 1 | Do you want to Start FTP?
 Stop FTP | File Sharing |vsftpd | 2 | Do you want to Stop FTP?
-Realod FTP | File Sharing | vsftpd| 3 | Do you want to reload FTP configuration?
+Reload FTP | File Sharing | vsftpd| 3 | Do you want to reload FTP configuration?
 
 ## User configuration
 When your application is configured you can use use it from your browser: _http://raspberry_host/control/_, when you connect it for the first time, app will ask you to create the first ***admin user***, than you can login and use it.
