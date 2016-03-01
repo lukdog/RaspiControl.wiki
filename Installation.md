@@ -50,7 +50,7 @@ Now, you are ready to install RaspiControl backend and use it to control your Ra
 Move in install directory inside RaspiControl (_/var/www/rapicontrol/install_), from here you can run install script:
 ```
 # chmod 500 install.sh
-# ./install.sh
+# ./install.sh -d
 ```
 In this way you are going to install RaspiControl and the python daemon that permits you to run sudo command in a secure way.
 if you want is possible also to choose what script have to install, to do this take a look to [install.sh script page](https://github.com/lukdog/RaspiControl/wiki/Install-Script).
