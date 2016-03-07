@@ -15,6 +15,9 @@ To be sure that a package is installed on your system you can run command
 `# dpkg -l | grep name`  
 where name is the name of the package, or a part of it.
 
+###### Lighttpd
+lighttpd is a **very-light** web server, it is very useful if used in system like Raspberry Pi, if you decide to use it, remember to **configure it** to use php with fpm module.
+
 ## Pre-Install
 If you want you can add an user that will be the owner of the application, to do that run command  
 `# useradd -d /var/www/control -m raspicontrol`  
