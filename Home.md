@@ -16,3 +16,8 @@ In order to use application you have to **install** and **configure it** in the 
 ## Tested Environments 
 I tested application on Raspbian on Raspberry Pi Version B, with Apache2, MySQL, PHP, Python and inotify-tools installed. I also tested it on a Debian PC with same environment and it worked good.
 I'm working to test it also in other distribution and platforms with different environments.
+
+OS | WEB-SERVER | DBMS | PHP | PYTHON | INOTIFY-TOOLS
+--- | --- | --- | --- | --- | ---
+Debian 8.2 | lighttpd 1.4-35 | MySql 5.5.46 | php 5.6.17 | 2.7.9 | 3.14
+Debian 8.2 | apache2 2.4.10 | MySql 5.5.46 | php 5.6.17 | 2.7.9 | 3.14
