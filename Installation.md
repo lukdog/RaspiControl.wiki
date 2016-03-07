@@ -4,9 +4,9 @@ For Non-Debian distribution commands can be different.
 
 ### Dependencies
 Before start be sure to have dependencies installed and configured on your system:
-* apache2 
+* lighttpd or apache2 (I suggest lighttpd if your system is installed on Raspbian)
 * mysql-server
-* php
+* php5
 * python
 * notify-tools  
 Last two packages are optional, but if you want to use RaspiControl also to running commands that requires root permissions (for example start and stop a service or shutdown the system) in a secure way you have also to install them.
