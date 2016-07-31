@@ -8,7 +8,7 @@ Before start be sure to have dependencies installed and configured on your syste
 * mysql-server
 * php5
 * python
-* notify-tools  
+* inotify-tools  
 Last two packages are optional, but if you want to use RaspiControl also to running commands that requires root permissions (for example start and stop a service or shutdown the system) in a secure way you have also to install them.
 
 To be sure that a package is installed on your system you can run command  
